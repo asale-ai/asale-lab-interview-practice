@@ -1,0 +1,41 @@
+{
+  "id": "interview-practice",
+  "renderer": "interview",
+  "repo": "asale-lab-interview-practice",
+  "post": "ai-english-mock-interview-practice",
+  "upstream": "Bilibili · Reddit",
+  "reference": "https://www.bilibili.com/video/BV14h411S7m9/",
+  "model": "gpt-6.3-astra",
+  "max_output_tokens": 900,
+  "copy": {
+    "en": [
+      "AI English mock interview practice",
+      "Answer a role-based question, get a follow-up tied to a detail from your answer, and see what to revise."
+    ],
+    "zh": [
+      "AI 英文模拟面试",
+      "按岗位练习一道英文面试题，获取针对回答细节的追问和修改建议。"
+    ],
+    "zh-TW": [
+      "AI 英文模擬面試",
+      "依職位練習一道英文面試題，取得針對回答細節的追問與修改建議。"
+    ]
+  },
+  "roles": {
+    "engineering": {
+      "label": "Software engineering",
+      "zh": "软件工程",
+      "question": "Tell me about a time you diagnosed a difficult technical issue. What did you do, and how did you verify the fix?"
+    },
+    "product": {
+      "label": "Product management",
+      "zh": "产品经理",
+      "question": "Tell me about a time you had to make a product trade-off with incomplete data. How did you decide, and what changed?"
+    },
+    "general": {
+      "label": "Behavioral interview",
+      "zh": "通用行为面试",
+      "question": "Describe a time you disagreed with a teammate. How did you handle it, and what was the outcome?"
+    }
+  }
+}
